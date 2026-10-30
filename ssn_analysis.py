@@ -165,4 +165,4 @@ def test_ssn_analysis():
     values, summary, figures = visualize_metabolic_space(parameters["clearance"].tolist(), parameters["heterogeneity"].tolist(), data["clinical category"].tolist(), color_scheme, outdir)
 
 
-test_ssn_analysis()
+#test_ssn_analysis()
